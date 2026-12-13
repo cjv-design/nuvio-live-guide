@@ -1,0 +1,208 @@
+[
+  {
+    "id": "live-favourites",
+    "title": "Live Favourites",
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": false,
+    "focusGlowEnabled": false,
+    "folders": [
+      {
+        "id": "live-favourites-trash",
+        "title": "Trash TV",
+        "sources": [
+          {
+            "type": "tv",
+            "genre": "",
+            "title": "Trash TV",
+            "addonId": "tv.au.livefavourites.catalog",
+            "provider": "addon",
+            "addonName": "Live Favourites",
+            "catalogId": "au-faves-trash",
+            "catalogName": "Trash TV",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main"
+          }
+        ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/trash.png",
+        "catalogSources": [
+          {
+            "type": "tv",
+            "addonId": "tv.au.livefavourites.catalog",
+            "catalogId": "au-faves-trash"
+          }
+        ],
+        "focusGifEnabled": false
+      },
+      {
+        "id": "live-favourites-retro",
+        "title": "Retro TV",
+        "sources": [
+          {
+            "type": "tv",
+            "genre": "",
+            "title": "Retro TV",
+            "addonId": "tv.au.livefavourites.catalog",
+            "provider": "addon",
+            "addonName": "Live Favourites",
+            "catalogId": "au-faves-retro",
+            "catalogName": "Retro TV",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main"
+          }
+        ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/retro.png",
+        "catalogSources": [
+          {
+            "type": "tv",
+            "addonId": "tv.au.livefavourites.catalog",
+            "catalogId": "au-faves-retro"
+          }
+        ],
+        "focusGifEnabled": false
+      },
+      {
+        "id": "live-favourites-kids",
+        "title": "Kids TV",
+        "sources": [
+          {
+            "type": "tv",
+            "genre": "",
+            "title": "Kids TV",
+            "addonId": "tv.au.livefavourites.catalog",
+            "provider": "addon",
+            "addonName": "Live Favourites",
+            "catalogId": "au-faves-kids",
+            "catalogName": "Kids TV",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main"
+          }
+        ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/kids.png",
+        "catalogSources": [
+          {
+            "type": "tv",
+            "addonId": "tv.au.livefavourites.catalog",
+            "catalogId": "au-faves-kids"
+          }
+        ],
+        "focusGifEnabled": false
+      },
+      {
+        "id": "live-favourites-now",
+        "title": "TV Now",
+        "sources": [
+          {
+            "type": "tv",
+            "genre": "",
+            "title": "TV Now",
+            "addonId": "tv.au.livefavourites.catalog",
+            "provider": "addon",
+            "addonName": "Live Favourites",
+            "catalogId": "au-faves-now",
+            "catalogName": "TV Now",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main"
+          }
+        ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/now.png",
+        "catalogSources": [
+          {
+            "type": "tv",
+            "addonId": "tv.au.livefavourites.catalog",
+            "catalogId": "au-faves-now"
+          }
+        ],
+        "focusGifEnabled": false
+      },
+      {
+        "id": "live-favourites-anime",
+        "title": "Anime",
+        "sources": [
+          {
+            "type": "tv",
+            "genre": "",
+            "title": "Anime",
+            "addonId": "tv.au.livefavourites.catalog",
+            "provider": "addon",
+            "addonName": "Live Favourites",
+            "catalogId": "au-faves-anime",
+            "catalogName": "Anime",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main"
+          }
+        ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/anime.png",
+        "catalogSources": [
+          {
+            "type": "tv",
+            "addonId": "tv.au.livefavourites.catalog",
+            "catalogId": "au-faves-anime"
+          }
+        ],
+        "focusGifEnabled": false
+      },
+      {
+        "id": "live-favourites-late",
+        "title": "After Dark",
+        "sources": [
+          {
+            "type": "tv",
+            "genre": "",
+            "title": "After Dark",
+            "addonId": "tv.au.livefavourites.catalog",
+            "provider": "addon",
+            "addonName": "Live Favourites",
+            "catalogId": "au-faves-late",
+            "catalogName": "After Dark",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main"
+          }
+        ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/late.png",
+        "catalogSources": [
+          {
+            "type": "tv",
+            "addonId": "tv.au.livefavourites.catalog",
+            "catalogId": "au-faves-late"
+          }
+        ],
+        "focusGifEnabled": false
+      },
+      {
+        "id": "live-favourites-news",
+        "title": "News",
+        "sources": [
+          {
+            "type": "tv",
+            "genre": "",
+            "title": "News",
+            "addonId": "tv.au.livefavourites.catalog",
+            "provider": "addon",
+            "addonName": "Live Favourites",
+            "catalogId": "au-faves-news",
+            "catalogName": "News",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main"
+          }
+        ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/news.png",
+        "catalogSources": [
+          {
+            "type": "tv",
+            "addonId": "tv.au.livefavourites.catalog",
+            "catalogId": "au-faves-news"
+          }
+        ],
+        "focusGifEnabled": false
+      }
+    ]
+  }
+]

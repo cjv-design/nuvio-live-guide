@@ -1,0 +1,60 @@
+{
+  "id": "tv.au.livefavourites.catalog",
+  "version": "1.0.0",
+  "name": "Live Favourites",
+  "description": "Seven live TV categories for Australian viewers. Playback uses your installed TV providers.",
+  "types": [
+    "tv"
+  ],
+  "resources": [
+    "catalog"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "au-faves-trash",
+      "name": "Trash TV",
+      "showInHome": false
+    },
+    {
+      "type": "tv",
+      "id": "au-faves-retro",
+      "name": "Retro TV",
+      "showInHome": false
+    },
+    {
+      "type": "tv",
+      "id": "au-faves-kids",
+      "name": "Kids TV",
+      "showInHome": false
+    },
+    {
+      "type": "tv",
+      "id": "au-faves-now",
+      "name": "TV Now",
+      "showInHome": false
+    },
+    {
+      "type": "tv",
+      "id": "au-faves-anime",
+      "name": "Anime",
+      "showInHome": false
+    },
+    {
+      "type": "tv",
+      "id": "au-faves-late",
+      "name": "After Dark",
+      "showInHome": false
+    },
+    {
+      "type": "tv",
+      "id": "au-faves-news",
+      "name": "News",
+      "showInHome": false
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "configurationRequired": false
+  }
+}

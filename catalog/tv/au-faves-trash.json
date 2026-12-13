@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "autv-mjh-married-at-first-sight-fast",
+      "type": "tv",
+      "name": "Married at First Sight",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/trash-1.png",
+      "posterShape": "poster",
+      "genres": [
+        "Trash TV"
+      ]
+    },
+    {
+      "id": "autv-mjh-cas41-fast",
+      "type": "tv",
+      "name": "Bondi Rescue",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/trash-2.png",
+      "posterShape": "poster",
+      "genres": [
+        "Trash TV"
+      ]
+    },
+    {
+      "id": "autv-mjh-cas24-fast",
+      "type": "tv",
+      "name": "Bondi Vet",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/trash-3.png",
+      "posterShape": "poster",
+      "genres": [
+        "Trash TV"
+      ]
+    },
+    {
+      "id": "autv-mjh-hardcorepawn-fast",
+      "type": "tv",
+      "name": "Hardcore Pawn",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/trash-4.png",
+      "posterShape": "poster",
+      "genres": [
+        "Trash TV"
+      ]
+    },
+    {
+      "id": "autv-mjh-bordersecurityaustralia-fast",
+      "type": "tv",
+      "name": "Border Security Australia",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/trash-5.png",
+      "posterShape": "poster",
+      "genres": [
+        "Trash TV"
+      ]
+    }
+  ]
+}

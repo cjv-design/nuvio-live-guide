@@ -2,6 +2,7 @@
 from datetime import date, datetime, timedelta
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import time
@@ -145,14 +146,19 @@ def save_json(path, obj):
 
 
 def publish():
-    period = friday(datetime.now(ZoneInfo("Australia/Hobart")).date())
+    today = datetime.now(ZoneInfo("Australia/Hobart")).date()
+    period = friday(today)
     specs = read("picks.json")
     signature = hashlib.sha256(Path("picks.json").read_bytes()).hexdigest()
     state = {"friday":period.isoformat(), "selection":signature}
     stamp = HOME / "week.json"
-    if stamp.exists() and read(stamp) == state:
-        print("The current week is already published.")
-        return
+    rehearsal = stamp.exists() and read(stamp) == state
+    if rehearsal:
+        if today.weekday() != 3 and os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch":
+            print("The current week is already published.")
+            return
+        period += timedelta(days=7)
+        print("Testing the next Friday without changing any files:", period, flush=True)
     previous = {m["id"] for p in HOME.glob("catalog/*/*.json") for m in read(p)["metas"]}
     manifest, collections = build_layout(specs)
     used, credits, rows = set(), {}, {}
@@ -161,6 +167,9 @@ def publish():
     gaps = [s["title"] for s in specs if len(rows[s["id"]]["metas"]) != s["size"]]
     require(not gaps, "Incomplete selections. Keeping the previous version. " + ", ".join(gaps))
     validate_rows(manifest, collections, rows, live=False)
+    if rehearsal:
+        print(f"Next week verified. {len(used - previous)} different titles. No files published.")
+        return
     save_json(HOME / "manifest.json", manifest)
     save_json(HOME / "Collections.json", collections)
     for spec in specs:

@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "m3458719b0_6a6a4a218ce7",
+      "type": "tv",
+      "name": "Rugrats",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/retro-1.png",
+      "posterShape": "poster",
+      "genres": [
+        "Retro TV"
+      ]
+    },
+    {
+      "id": "m3458719b0_703af8c7a6ee",
+      "type": "tv",
+      "name": "Nickelodeon Classics",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/retro-2.png",
+      "posterShape": "poster",
+      "genres": [
+        "Retro TV"
+      ]
+    },
+    {
+      "id": "m3458719b0_68fa3d128d58",
+      "type": "tv",
+      "name": "Cartoon Cartoons",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/retro-3.png",
+      "posterShape": "poster",
+      "genres": [
+        "Retro TV"
+      ]
+    },
+    {
+      "id": "m3458719b0_d46f2217452c",
+      "type": "tv",
+      "name": "Pluto TV Retro Kid",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/retro-4.png",
+      "posterShape": "poster",
+      "genres": [
+        "Retro TV"
+      ]
+    },
+    {
+      "id": "autv-plex-697140a85d851f5e69414688-62ba4aaff663580a7238f327",
+      "type": "tv",
+      "name": "Sonic TV",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/retro-5.png",
+      "posterShape": "poster",
+      "genres": [
+        "Retro TV"
+      ]
+    }
+  ]
+}

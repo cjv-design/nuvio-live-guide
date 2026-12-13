@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "autv-mjh-10shake-vic",
+      "type": "tv",
+      "name": "Nickelodeon",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/kids-1.png",
+      "posterShape": "poster",
+      "genres": [
+        "Kids TV"
+      ]
+    },
+    {
+      "id": "m3458719b0_23143f92b09f",
+      "type": "tv",
+      "name": "SpongeBob SquarePants",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/kids-2.png",
+      "posterShape": "poster",
+      "genres": [
+        "Kids TV"
+      ]
+    },
+    {
+      "id": "autv-plex-697140a85d851f5e69414688-6615522e50e81fa51eb0df60",
+      "type": "tv",
+      "name": "Sonic the Hedgehog",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/kids-3.png",
+      "posterShape": "poster",
+      "genres": [
+        "Kids TV"
+      ]
+    },
+    {
+      "id": "m3458719b0_88585258b966",
+      "type": "tv",
+      "name": "Pluto TV Kids Club",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/kids-4.png",
+      "posterShape": "poster",
+      "genres": [
+        "Kids TV"
+      ]
+    },
+    {
+      "id": "autv-mjh-abc-kids",
+      "type": "tv",
+      "name": "ABC Kids",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/kids-5.png",
+      "posterShape": "poster",
+      "genres": [
+        "Kids TV"
+      ]
+    }
+  ]
+}

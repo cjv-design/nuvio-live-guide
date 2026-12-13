@@ -1,0 +1,44 @@
+{
+  "metas": [
+    {
+      "id": "autv-mjh-abc-news",
+      "type": "tv",
+      "name": "ABC NEWS",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/news-1.png",
+      "posterShape": "poster",
+      "genres": [
+        "News"
+      ]
+    },
+    {
+      "id": "autv-mjh-bbc-news",
+      "type": "tv",
+      "name": "BBC News",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/news-2.png",
+      "posterShape": "poster",
+      "genres": [
+        "News"
+      ]
+    },
+    {
+      "id": "autv-mjh-cas32-fast",
+      "type": "tv",
+      "name": "7NEWS Spotlight",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/news-3.png",
+      "posterShape": "poster",
+      "genres": [
+        "News"
+      ]
+    },
+    {
+      "id": "autv-mjh-60-minutes-australia-fast",
+      "type": "tv",
+      "name": "60 Minutes Australia",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/news-4.png",
+      "posterShape": "poster",
+      "genres": [
+        "News"
+      ]
+    }
+  ]
+}

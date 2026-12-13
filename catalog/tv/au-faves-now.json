@@ -1,0 +1,44 @@
+{
+  "metas": [
+    {
+      "id": "autv-mjh-the-block-247-fast",
+      "type": "tv",
+      "name": "The Block 24/7",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/now-1.png",
+      "posterShape": "poster",
+      "genres": [
+        "TV Now"
+      ]
+    },
+    {
+      "id": "autv-mjh-abc-me",
+      "type": "tv",
+      "name": "ABC Entertains",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/now-2.png",
+      "posterShape": "poster",
+      "genres": [
+        "TV Now"
+      ]
+    },
+    {
+      "id": "autv-mjh-10peach-vic",
+      "type": "tv",
+      "name": "10 Comedy",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/now-3.png",
+      "posterShape": "poster",
+      "genres": [
+        "TV Now"
+      ]
+    },
+    {
+      "id": "autv-mjh-10bold-vic",
+      "type": "tv",
+      "name": "10 Drama",
+      "poster": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/now-4.png",
+      "posterShape": "poster",
+      "genres": [
+        "TV Now"
+      ]
+    }
+  ]
+}

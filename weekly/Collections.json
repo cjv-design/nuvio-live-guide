@@ -1,0 +1,386 @@
+[
+  {
+    "id": "weekly-picks",
+    "title": "Pick Something For Me",
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": false,
+    "focusGlowEnabled": false,
+    "folders": [
+      {
+        "id": "weekly-pick-friday",
+        "title": "Friday Night In",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-friday.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-friday",
+            "genre": "",
+            "title": "Friday Night In",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Friday Night In",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-friday"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-rewind",
+        "title": "Childhood Rewind",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-rewind.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-rewind",
+            "genre": "",
+            "title": "Childhood Rewind",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Childhood Rewind",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-rewind"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-mind",
+        "title": "Mind Blown",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-mind.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-mind",
+            "genre": "",
+            "title": "Mind Blown",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Mind Blown",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-mind"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-music",
+        "title": "Backstage Pass",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-music.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-music",
+            "genre": "",
+            "title": "Backstage Pass",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Backstage Pass",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-music"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-guilty",
+        "title": "Guilty Pleasures",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-guilty.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-guilty",
+            "genre": "",
+            "title": "Guilty Pleasures",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Guilty Pleasures",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-guilty"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-rabbit",
+        "title": "Down the Rabbit Hole",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-rabbit.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-rabbit",
+            "genre": "",
+            "title": "Down the Rabbit Hole",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Down the Rabbit Hole",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-rabbit"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-gems",
+        "title": "Hidden Gems",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-gems.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-gems",
+            "genre": "",
+            "title": "Hidden Gems",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Hidden Gems",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-gems"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-late-night",
+        "title": "Late Night TV",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-late-night.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-late-night",
+            "genre": "",
+            "title": "Late Night TV",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Late Night TV",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-late-night"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rewind-tv",
+    "title": "Saturday Morning TV",
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": false,
+    "focusGlowEnabled": false,
+    "folders": [
+      {
+        "id": "weekly-pick-saturday",
+        "title": "Saturday Morning 1999",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-saturday.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-saturday",
+            "genre": "",
+            "title": "Saturday Morning 1999",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Saturday Morning 1999",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-saturday"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-school",
+        "title": "After School 2004",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-school.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-school",
+            "genre": "",
+            "title": "After School 2004",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "After School 2004",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-school"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-animation",
+        "title": "Classic Simpsons & Adult Animation",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-animation.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-animation",
+            "genre": "",
+            "title": "Classic Simpsons & Adult Animation",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Classic Simpsons & Adult Animation",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-animation"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-mtv",
+        "title": "Old School MTV",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-mtv.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-mtv",
+            "genre": "",
+            "title": "Old School MTV",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Old School MTV",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-mtv"
+          }
+        ]
+      },
+      {
+        "id": "weekly-pick-aussie",
+        "title": "Aussie Childhood Classics",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverImageUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/art/pick-aussie.png",
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-aussie",
+            "genre": "",
+            "title": "Aussie Childhood Classics",
+            "provider": "addon",
+            "addonName": "Weekly Picks",
+            "catalogName": "Aussie Childhood Classics",
+            "addonBaseUrl": "https://raw.githubusercontent.com/cjv-design/nuvio-live-guide/main/weekly"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "tv.au.weeklypicks.catalog",
+            "catalogId": "pick-aussie"
+          }
+        ]
+      }
+    ]
+  }
+]

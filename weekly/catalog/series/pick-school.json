@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "type": "series",
+      "id": "tt0278866",
+      "name": "Kim Possible",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/158/396340.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "type": "series",
+      "id": "tt0273366",
+      "name": "Lizzie McGuire",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/23/58873.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "type": "series",
+      "id": "tt0363328",
+      "name": "Drake & Josh",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/258/647005.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "type": "series",
+      "id": "tt0206512",
+      "name": "SpongeBob SquarePants",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/594/1486607.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "type": "movie",
+      "id": "tt0099785",
+      "name": "Home Alone",
+      "poster": "https://images.metahub.space/poster/small/tt0099785/img",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "type": "movie",
+      "id": "tt0113497",
+      "name": "Jumanji",
+      "poster": "https://images.metahub.space/poster/small/tt0113497/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "type": "movie",
+      "id": "tt0107977",
+      "name": "Robin Hood: Men in Tights",
+      "poster": "https://images.metahub.space/poster/small/tt0107977/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "type": "movie",
+      "id": "tt0117705",
+      "name": "Space Jam",
+      "poster": "https://images.metahub.space/poster/small/tt0117705/img",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "type": "movie",
+      "id": "tt0114709",
+      "name": "Toy Story",
+      "poster": "https://images.metahub.space/poster/small/tt0114709/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "type": "movie",
+      "id": "tt0110357",
+      "name": "The Lion King",
+      "poster": "https://images.metahub.space/poster/small/tt0110357/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "type": "series",
+      "id": "tt0103529",
+      "name": "Round the Twist",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/10/26169.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "type": "series",
+      "id": "tt0343229",
+      "name": "The Adventures of Blinky Bill",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/68/170824.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "type": "series",
+      "id": "tt0456029",
+      "name": "Blue Water High",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/59/148488.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2005"
+    },
+    {
+      "type": "series",
+      "id": "tt0278876",
+      "name": "The Saddle Club",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/106/266889.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    }
+  ]
+}

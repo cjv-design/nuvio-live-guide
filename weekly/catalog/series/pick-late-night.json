@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "type": "series",
+      "id": "tt0386676",
+      "name": "The Office",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204342.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2005"
+    },
+    {
+      "type": "series",
+      "id": "tt0472954",
+      "name": "It's Always Sunny in Philadelphia",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/636/1592247.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2005"
+    },
+    {
+      "type": "series",
+      "id": "tt2467372",
+      "name": "Brooklyn Nine-Nine",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/402/1007484.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "type": "series",
+      "id": "tt1266020",
+      "name": "Parks and Recreation",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204341.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2009"
+    },
+    {
+      "type": "series",
+      "id": "tt0487831",
+      "name": "The IT Crowd",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/4/11405.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2006"
+    },
+    {
+      "type": "series",
+      "id": "tt0262150",
+      "name": "Black Books",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/81/204617.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    }
+  ]
+}

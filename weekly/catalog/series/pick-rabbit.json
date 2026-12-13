@@ -1,0 +1,44 @@
+{
+  "metas": [
+    {
+      "type": "series",
+      "id": "tt7768848",
+      "name": "Wild Wild Country",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/147/367698.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "type": "series",
+      "id": "tt10222764",
+      "name": "The Vow",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/426/1066184.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2020"
+    },
+    {
+      "type": "series",
+      "id": "tt11318602",
+      "name": "Don't F**k with Cats: Hunting an Internet Killer",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/229/574456.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    },
+    {
+      "type": "series",
+      "id": "tt5189670",
+      "name": "Making a Murderer",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/46/116051.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    },
+    {
+      "type": "series",
+      "id": "tt6792200",
+      "name": "The Keepers",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/108/270245.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2017"
+    }
+  ]
+}

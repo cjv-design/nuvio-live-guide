@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "type": "series",
+      "id": "tt0101188",
+      "name": "Rugrats",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/402/1007439.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "type": "series",
+      "id": "tt0115200",
+      "name": "Hey Arnold!",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/61868.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "type": "series",
+      "id": "tt0101084",
+      "name": "Doug",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60457.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "type": "series",
+      "id": "tt0106115",
+      "name": "Rocko's Modern Life",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60503.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    }
+  ]
+}

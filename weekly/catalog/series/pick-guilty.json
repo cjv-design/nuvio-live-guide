@@ -1,0 +1,44 @@
+{
+  "metas": [
+    {
+      "type": "series",
+      "id": "tt1674417",
+      "name": "Hardcore Pawn",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/15898.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
+    },
+    {
+      "type": "series",
+      "id": "tt1492088",
+      "name": "Pawn Stars",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/644/1612373.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2009"
+    },
+    {
+      "type": "series",
+      "id": "tt1785123",
+      "name": "Storage Wars",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/583/1457809.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
+    },
+    {
+      "type": "series",
+      "id": "tt0983514",
+      "name": "Kitchen Nightmares",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/631/1579104.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "type": "series",
+      "id": "tt0437005",
+      "name": "Hell's Kitchen",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/641/1603532.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2005"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "type": "series",
+      "id": "tt0096697",
+      "name": "The Simpsons",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/637/1594614.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "type": "series",
+      "id": "tt0149460",
+      "name": "Futurama",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/633/1584696.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "type": "series",
+      "id": "tt0121955",
+      "name": "South Park",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604427.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "type": "series",
+      "id": "tt0118375",
+      "name": "King of the Hill",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/633/1583514.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    }
+  ]
+}

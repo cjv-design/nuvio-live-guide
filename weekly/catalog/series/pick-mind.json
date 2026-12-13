@@ -1,0 +1,44 @@
+{
+  "metas": [
+    {
+      "type": "series",
+      "id": "tt5491994",
+      "name": "Planet Earth II",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/87/219457.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "type": "series",
+      "id": "tt10394800",
+      "name": "The Planets",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/197/494132.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    },
+    {
+      "type": "series",
+      "id": "tt0835010",
+      "name": "How It's Made",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/67/168064.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "type": "series",
+      "id": "tt10810430",
+      "name": "The Mind, Explained",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/373/932569.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    },
+    {
+      "type": "series",
+      "id": "tt6333098",
+      "name": "Abstract: The Art of Design",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/108/271806.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2017"
+    }
+  ]
+}

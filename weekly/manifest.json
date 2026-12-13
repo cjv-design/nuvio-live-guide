@@ -1,0 +1,97 @@
+{
+  "id": "tv.au.weeklypicks.catalog",
+  "version": "1.0.0",
+  "name": "Weekly Picks",
+  "description": "Film and series picks refreshed on Fridays. Title data and artwork via Cinemeta and TVmaze (tvmaze.com).",
+  "types": [
+    "movie",
+    "series"
+  ],
+  "resources": [
+    "catalog"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "pick-friday",
+      "name": "Friday Night In",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "pick-rewind",
+      "name": "Childhood Rewind",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pick-mind",
+      "name": "Mind Blown",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "pick-music",
+      "name": "Backstage Pass",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pick-guilty",
+      "name": "Guilty Pleasures",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pick-rabbit",
+      "name": "Down the Rabbit Hole",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "pick-gems",
+      "name": "Hidden Gems",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pick-late-night",
+      "name": "Late Night TV",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pick-saturday",
+      "name": "Saturday Morning 1999",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pick-school",
+      "name": "After School 2004",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pick-animation",
+      "name": "Classic Simpsons & Adult Animation",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pick-mtv",
+      "name": "Old School MTV",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pick-aussie",
+      "name": "Aussie Childhood Classics",
+      "showInHome": false
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "configurationRequired": false
+  }
+}

@@ -1,0 +1,49 @@
+name: Catalogue care
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '43 20 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: nuvio-catalogue
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check channels, collections and artwork
+        run: |
+          python3 -B -m unittest -v test_catalogue
+          python3 -B care.py
+      - name: Sample regional programme listings
+        if: always() && (github.event_name != 'push' || !hashFiles('weekly_build.py'))
+        run: python3 -B now_next.py
+  refresh:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Build the Friday selection and verify before publishing
+        if: hashFiles('weekly_build.py') != '' && hashFiles('picks.json') != ''
+        run: |
+          python3 -B -m unittest discover -v
+          python3 -B care.py --offline
+          python3 -B weekly_build.py
+          python3 -B care.py --offline
+          git add -- weekly
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh verified weekly film and series picks'
+            git push origin HEAD:main
+          fi

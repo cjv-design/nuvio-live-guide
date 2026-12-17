@@ -2,43 +2,43 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt1674417",
-      "name": "Hardcore Pawn",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/15898.jpg",
+      "id": "tt2342499",
+      "name": "Below Deck",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/645/1614746.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2010"
+      "releaseInfo": "2013"
     },
     {
       "type": "series",
-      "id": "tt1492088",
-      "name": "Pawn Stars",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/644/1612373.jpg",
+      "id": "tt1563069",
+      "name": "Jersey Shore",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/15613.jpg",
       "posterShape": "poster",
       "releaseInfo": "2009"
     },
     {
       "type": "series",
-      "id": "tt1785123",
-      "name": "Storage Wars",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/583/1457809.jpg",
+      "id": "tt1960255",
+      "name": "Geordie Shore",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/613/1532899.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2010"
+      "releaseInfo": "2011"
     },
     {
       "type": "series",
-      "id": "tt0983514",
-      "name": "Kitchen Nightmares",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/631/1579104.jpg",
+      "id": "tt2242025",
+      "name": "Hotel Hell",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/458/1147116.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2007"
+      "releaseInfo": "2012"
     },
     {
       "type": "series",
-      "id": "tt0437005",
-      "name": "Hell's Kitchen",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/641/1603532.jpg",
+      "id": "tt1863526",
+      "name": "Bar Rescue",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/615/1538578.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2005"
+      "releaseInfo": "2011"
     }
   ]
 }

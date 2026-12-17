@@ -2,43 +2,43 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt5491994",
-      "name": "Planet Earth II",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/87/219457.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2016"
-    },
-    {
-      "type": "series",
-      "id": "tt10394800",
-      "name": "The Planets",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/197/494132.jpg",
+      "id": "tt9253866",
+      "name": "Our Planet",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/606/1516540.jpg",
       "posterShape": "poster",
       "releaseInfo": "2019"
     },
     {
       "type": "series",
-      "id": "tt0835010",
-      "name": "How It's Made",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/67/168064.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "type": "series",
-      "id": "tt10810430",
-      "name": "The Mind, Explained",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/373/932569.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2019"
-    },
-    {
-      "type": "series",
-      "id": "tt6333098",
-      "name": "Abstract: The Art of Design",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/108/271806.jpg",
+      "id": "tt6769208",
+      "name": "Blue Planet II",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/133/332926.jpg",
       "posterShape": "poster",
       "releaseInfo": "2017"
+    },
+    {
+      "type": "series",
+      "id": "tt1051155",
+      "name": "The Universe",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/3/9118.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "type": "series",
+      "id": "tt2078690",
+      "name": "Brain Games",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/236/591512.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "type": "series",
+      "id": "tt1832668",
+      "name": "How the Universe Works",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/450/1127097.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
     }
   ]
 }

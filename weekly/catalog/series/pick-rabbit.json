@@ -2,43 +2,43 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt7768848",
-      "name": "Wild Wild Country",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/147/367698.jpg",
+      "id": "tt22797582",
+      "name": "American Nightmare",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246769.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024"
+    },
+    {
+      "type": "series",
+      "id": "tt7552556",
+      "name": "Evil Genius",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/219/549891.jpg",
       "posterShape": "poster",
       "releaseInfo": "2018"
     },
     {
       "type": "series",
-      "id": "tt10222764",
-      "name": "The Vow",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/426/1066184.jpg",
+      "id": "tt15479704",
+      "name": "The Puppet Master: Hunting the Ultimate Conman",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/390/976774.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "type": "series",
+      "id": "tt18260538",
+      "name": "Bad Vegan: Fame. Fraud. Fugitives.",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/633/1584336.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "type": "series",
+      "id": "tt11600174",
+      "name": "The Pharmacist",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/238/596473.jpg",
       "posterShape": "poster",
       "releaseInfo": "2020"
-    },
-    {
-      "type": "series",
-      "id": "tt11318602",
-      "name": "Don't F**k with Cats: Hunting an Internet Killer",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/229/574456.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2019"
-    },
-    {
-      "type": "series",
-      "id": "tt5189670",
-      "name": "Making a Murderer",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/46/116051.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2015"
-    },
-    {
-      "type": "series",
-      "id": "tt6792200",
-      "name": "The Keepers",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/108/270245.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2017"
     }
   ]
 }

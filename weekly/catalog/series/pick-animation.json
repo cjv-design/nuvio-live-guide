@@ -10,27 +10,27 @@
     },
     {
       "type": "series",
-      "id": "tt0149460",
-      "name": "Futurama",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/633/1584696.jpg",
+      "id": "tt0182576",
+      "name": "Family Guy",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/609/1523259.jpg",
       "posterShape": "poster",
       "releaseInfo": "1999"
     },
     {
       "type": "series",
-      "id": "tt0121955",
-      "name": "South Park",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604427.jpg",
+      "id": "tt0397306",
+      "name": "American Dad!",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/611/1528249.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "2005"
     },
     {
       "type": "series",
-      "id": "tt0118375",
-      "name": "King of the Hill",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/633/1583514.jpg",
+      "id": "tt1195935",
+      "name": "The Cleveland Show",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/58/146119.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "2009"
     }
   ]
 }

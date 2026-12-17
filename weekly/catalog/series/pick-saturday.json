@@ -2,35 +2,35 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt0101188",
-      "name": "Rugrats",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/402/1007439.jpg",
+      "id": "tt0167743",
+      "name": "The Wild Thornberrys",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/64/162179.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1991"
+      "releaseInfo": "1998"
     },
     {
       "type": "series",
-      "id": "tt0115200",
-      "name": "Hey Arnold!",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/61868.jpg",
+      "id": "tt0131664",
+      "name": "The Angry Beavers",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/494/1235400.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1996"
+      "releaseInfo": "1997"
     },
     {
       "type": "series",
-      "id": "tt0101084",
-      "name": "Doug",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60457.jpg",
+      "id": "tt0154061",
+      "name": "CatDog",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/42/106385.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1991"
+      "releaseInfo": "1998"
     },
     {
       "type": "series",
-      "id": "tt0106115",
-      "name": "Rocko's Modern Life",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60503.jpg",
+      "id": "tt0108684",
+      "name": "Aaahh!!! Real Monsters",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/494/1235059.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1993"
+      "releaseInfo": "1994"
     }
   ]
 }

@@ -2,51 +2,51 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt0386676",
-      "name": "The Office",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204342.jpg",
+      "id": "tt0367279",
+      "name": "Arrested Development",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/338/846049.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2005"
+      "releaseInfo": "2003"
     },
     {
       "type": "series",
-      "id": "tt0472954",
-      "name": "It's Always Sunny in Philadelphia",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/636/1592247.jpg",
+      "id": "tt1610527",
+      "name": "Workaholics",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/2/5510.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2005"
+      "releaseInfo": "2011"
     },
     {
       "type": "series",
-      "id": "tt2467372",
-      "name": "Brooklyn Nine-Nine",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/402/1007484.jpg",
+      "id": "tt1220617",
+      "name": "The Inbetweeners",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/16301.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2013"
+      "releaseInfo": "2008"
     },
     {
       "type": "series",
-      "id": "tt1266020",
-      "name": "Parks and Recreation",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204341.jpg",
+      "id": "tt0387764",
+      "name": "Peep Show",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/2/5567.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "type": "series",
+      "id": "tt4477976",
+      "name": "Superstore",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/402/1007462.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    },
+    {
+      "type": "series",
+      "id": "tt1439629",
+      "name": "Community",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/2/5134.jpg",
       "posterShape": "poster",
       "releaseInfo": "2009"
-    },
-    {
-      "type": "series",
-      "id": "tt0487831",
-      "name": "The IT Crowd",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/4/11405.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2006"
-    },
-    {
-      "type": "series",
-      "id": "tt0262150",
-      "name": "Black Books",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/81/204617.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
     }
   ]
 }

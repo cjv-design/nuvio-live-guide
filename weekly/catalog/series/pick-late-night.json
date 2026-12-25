@@ -2,51 +2,51 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt0367279",
-      "name": "Arrested Development",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/338/846049.jpg",
+      "id": "tt0496424",
+      "name": "30 Rock",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/467/1167896.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "2006"
     },
     {
       "type": "series",
-      "id": "tt1610527",
-      "name": "Workaholics",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/2/5510.jpg",
+      "id": "tt0285403",
+      "name": "Scrubs",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/4/11371.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2011"
+      "releaseInfo": "2001"
     },
     {
       "type": "series",
-      "id": "tt1220617",
-      "name": "The Inbetweeners",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/16301.jpg",
+      "id": "tt4955642",
+      "name": "The Good Place",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/395/989291.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2008"
+      "releaseInfo": "2016"
     },
     {
       "type": "series",
-      "id": "tt0387764",
-      "name": "Peep Show",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/2/5567.jpg",
+      "id": "tt4647692",
+      "name": "Letterkenny",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/436/1092299.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "2016"
     },
     {
       "type": "series",
-      "id": "tt4477976",
-      "name": "Superstore",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/402/1007462.jpg",
+      "id": "tt3526078",
+      "name": "Schitt's Creek",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/279/697623.jpg",
       "posterShape": "poster",
       "releaseInfo": "2015"
     },
     {
       "type": "series",
-      "id": "tt1439629",
-      "name": "Community",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/2/5134.jpg",
+      "id": "tt0098904",
+      "name": "Seinfeld",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/83/207960.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2009"
+      "releaseInfo": "1989"
     }
   ]
 }

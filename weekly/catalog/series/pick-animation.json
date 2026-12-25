@@ -10,25 +10,25 @@
     },
     {
       "type": "series",
-      "id": "tt0182576",
-      "name": "Family Guy",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/609/1523259.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "type": "series",
-      "id": "tt0397306",
-      "name": "American Dad!",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/611/1528249.jpg",
+      "id": "tt0437745",
+      "name": "Robot Chicken",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/587/1468712.jpg",
       "posterShape": "poster",
       "releaseInfo": "2005"
     },
     {
       "type": "series",
-      "id": "tt1195935",
-      "name": "The Cleveland Show",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/58/146119.jpg",
+      "id": "tt0118298",
+      "name": "Daria",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/13/34298.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "type": "series",
+      "id": "tt1486217",
+      "name": "Archer",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/475/1188095.jpg",
       "posterShape": "poster",
       "releaseInfo": "2009"
     }

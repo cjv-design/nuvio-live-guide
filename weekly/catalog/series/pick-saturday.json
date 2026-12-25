@@ -2,35 +2,35 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt0167743",
-      "name": "The Wild Thornberrys",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/64/162179.jpg",
+      "id": "tt0115157",
+      "name": "Dexter's Laboratory",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/11/27891.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
+      "releaseInfo": "1996"
     },
     {
       "type": "series",
-      "id": "tt0131664",
-      "name": "The Angry Beavers",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/494/1235400.jpg",
+      "id": "tt0118360",
+      "name": "Johnny Bravo",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/19/48986.jpg",
       "posterShape": "poster",
       "releaseInfo": "1997"
     },
     {
       "type": "series",
-      "id": "tt0154061",
-      "name": "CatDog",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/42/106385.jpg",
+      "id": "tt0175058",
+      "name": "The Powerpuff Girls",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/11/27896.jpg",
       "posterShape": "poster",
       "releaseInfo": "1998"
     },
     {
       "type": "series",
-      "id": "tt0108684",
-      "name": "Aaahh!!! Real Monsters",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/494/1235059.jpg",
+      "id": "tt0118289",
+      "name": "Cow and Chicken",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/43/109704.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1994"
+      "releaseInfo": "1997"
     }
   ]
 }

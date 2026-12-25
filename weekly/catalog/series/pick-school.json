@@ -2,35 +2,35 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt0235918",
-      "name": "The Fairly OddParents",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/402/1006095.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "type": "series",
-      "id": "tt0366005",
-      "name": "Danny Phantom",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/478/1195260.jpg",
+      "id": "tt0419326",
+      "name": "Foster's Home for Imaginary Friends",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/324/810582.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
       "type": "series",
-      "id": "tt0244926",
-      "name": "Rocket Power",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60505.jpg",
+      "id": "tt0184111",
+      "name": "Ed, Edd n' Eddy",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/61412.jpg",
       "posterShape": "poster",
       "releaseInfo": "1999"
     },
     {
       "type": "series",
-      "id": "tt0320808",
-      "name": "The Adventures of Jimmy Neutron: Boy Genius",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/494/1235083.jpg",
+      "id": "tt0278238",
+      "name": "Samurai Jack",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/33/82695.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "2001"
+    },
+    {
+      "type": "series",
+      "id": "tt0259141",
+      "name": "Jackie Chan Adventures",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/22/57089.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
     }
   ]
 }

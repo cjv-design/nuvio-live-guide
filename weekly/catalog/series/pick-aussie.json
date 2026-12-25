@@ -2,35 +2,35 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt0108885",
-      "name": "Ocean Girl",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/68/172318.jpg",
+      "id": "tt0286342",
+      "name": "Bananas in Pyjamas",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/31/79243.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1994"
+      "releaseInfo": "1992"
     },
     {
       "type": "series",
-      "id": "tt0112174",
-      "name": "Spellbinder",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/22/56810.jpg",
+      "id": "tt0454656",
+      "name": "The Wiggles",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/254/636300.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1995"
+      "releaseInfo": "1998"
     },
     {
       "type": "series",
-      "id": "tt0491603",
-      "name": "H2O: Just Add Water",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/43/107555.jpg",
+      "id": "tt0111978",
+      "name": "The Genie From Down Under",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/617/1543015.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2006"
+      "releaseInfo": "1996"
     },
     {
       "type": "series",
-      "id": "tt0401079",
-      "name": "Wicked Science",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/51/128000.jpg",
+      "id": "tt0098803",
+      "name": "The Girl from Tomorrow",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/34/87338.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2004"
+      "releaseInfo": "1992"
     }
   ]
 }

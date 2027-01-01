@@ -2,43 +2,43 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt1497563",
-      "name": "Hoarders",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/543/1357907.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2009"
-    },
-    {
-      "type": "series",
-      "id": "tt0395891",
-      "name": "Pimp My Ride",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/13/34307.jpg",
+      "id": "tt0411040",
+      "name": "Wife Swap",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/15701.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
       "type": "series",
-      "id": "tt0439351",
-      "name": "Border Security: Australia's Front Line",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/82/205531.jpg",
+      "id": "tt0418372",
+      "name": "The Block",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/634/1586153.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2004"
+      "releaseInfo": "2003"
     },
     {
       "type": "series",
-      "id": "tt0963967",
-      "name": "Bondi Rescue",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/150/377279.jpg",
+      "id": "tt2498968",
+      "name": "Catfish: The TV Show",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/449/1123769.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2006"
+      "releaseInfo": "2012"
     },
     {
       "type": "series",
-      "id": "tt1723626",
-      "name": "Bondi Vet",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/36/91086.jpg",
+      "id": "tt6045142",
+      "name": "Dr. Pimple Popper",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139086.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2009"
+      "releaseInfo": "2018"
+    },
+    {
+      "type": "series",
+      "id": "tt1809014",
+      "name": "My Strange Addiction",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/473/1183347.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
     }
   ]
 }

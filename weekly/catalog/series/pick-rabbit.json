@@ -2,43 +2,43 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt10166622",
-      "name": "The Dropout",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/395/987963.jpg",
+      "id": "tt7889220",
+      "name": "Dirty Money",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/604/1510946.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "type": "series",
+      "id": "tt28253602",
+      "name": "How to Become a Cult Leader",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/467/1169210.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "type": "series",
+      "id": "tt7985576",
+      "name": "The Serpent",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/290/725324.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "type": "series",
+      "id": "tt8740976",
+      "name": "Inventing Anna",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393394.jpg",
       "posterShape": "poster",
       "releaseInfo": "2022"
     },
     {
       "type": "series",
-      "id": "tt8300324",
-      "name": "I Am a Killer",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/551/1377545.jpg",
+      "id": "tt9174558",
+      "name": "Dopesick",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/592/1480209.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2018"
-    },
-    {
-      "type": "series",
-      "id": "tt0914376",
-      "name": "The Innocent Man",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/178/445631.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2018"
-    },
-    {
-      "type": "series",
-      "id": "tt7349602",
-      "name": "The Confession Tapes",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/126/316724.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2017"
-    },
-    {
-      "type": "series",
-      "id": "tt9642938",
-      "name": "Unsolved Mysteries",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/594/1487236.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2020"
+      "releaseInfo": "2021"
     }
   ]
 }

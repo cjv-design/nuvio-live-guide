@@ -2,35 +2,35 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt0115157",
-      "name": "Dexter's Laboratory",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/11/27891.jpg",
+      "id": "tt0126170",
+      "name": "Recess",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/23/58538.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "type": "series",
+      "id": "tt0169414",
+      "name": "Arthur",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/487/1219265.jpg",
       "posterShape": "poster",
       "releaseInfo": "1996"
     },
     {
       "type": "series",
-      "id": "tt0118360",
-      "name": "Johnny Bravo",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/19/48986.jpg",
+      "id": "tt0108847",
+      "name": "The Magic School Bus",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/63/157993.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "1994"
     },
     {
       "type": "series",
-      "id": "tt0175058",
-      "name": "The Powerpuff Girls",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/11/27896.jpg",
+      "id": "tt0105941",
+      "name": "Animaniacs",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/25/64454.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "type": "series",
-      "id": "tt0118289",
-      "name": "Cow and Chicken",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/43/109704.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "1993"
     }
   ]
 }

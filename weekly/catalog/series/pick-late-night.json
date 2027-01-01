@@ -2,51 +2,51 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt0496424",
-      "name": "30 Rock",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/467/1167896.jpg",
+      "id": "tt0264235",
+      "name": "Curb Your Enthusiasm",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/500/1250735.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2006"
+      "releaseInfo": "2000"
     },
     {
       "type": "series",
-      "id": "tt0285403",
-      "name": "Scrubs",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/4/11371.jpg",
+      "id": "tt7908628",
+      "name": "What We Do in the Shadows",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/535/1337833.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    },
+    {
+      "type": "series",
+      "id": "tt2575988",
+      "name": "Silicon Valley",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/215/538434.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "type": "series",
+      "id": "tt1759761",
+      "name": "Veep",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/189/472887.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012"
+    },
+    {
+      "type": "series",
+      "id": "tt0106004",
+      "name": "Frasier",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/611/1528088.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "type": "series",
+      "id": "tt0290988",
+      "name": "Trailer Park Boys",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/2/5013.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
-    },
-    {
-      "type": "series",
-      "id": "tt4955642",
-      "name": "The Good Place",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/395/989291.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2016"
-    },
-    {
-      "type": "series",
-      "id": "tt4647692",
-      "name": "Letterkenny",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/436/1092299.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2016"
-    },
-    {
-      "type": "series",
-      "id": "tt3526078",
-      "name": "Schitt's Creek",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/279/697623.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2015"
-    },
-    {
-      "type": "series",
-      "id": "tt0098904",
-      "name": "Seinfeld",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/83/207960.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
     }
   ]
 }

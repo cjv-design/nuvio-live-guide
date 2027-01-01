@@ -10,27 +10,27 @@
     },
     {
       "type": "series",
-      "id": "tt0437745",
-      "name": "Robot Chicken",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/587/1468712.jpg",
+      "id": "tt0373732",
+      "name": "The Boondocks",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/16045.jpg",
       "posterShape": "poster",
       "releaseInfo": "2005"
     },
     {
       "type": "series",
-      "id": "tt0118298",
-      "name": "Daria",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/13/34298.jpg",
+      "id": "tt0297494",
+      "name": "Aqua Teen Hunger Force",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/78/196672.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "2000"
     },
     {
       "type": "series",
-      "id": "tt1486217",
-      "name": "Archer",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/475/1188095.jpg",
+      "id": "tt1561755",
+      "name": "Bob's Burgers",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/659/1649252.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2009"
+      "releaseInfo": "2011"
     }
   ]
 }

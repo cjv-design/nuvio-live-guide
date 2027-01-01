@@ -2,35 +2,35 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt0286342",
-      "name": "Bananas in Pyjamas",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/31/79243.jpg",
+      "id": "tt0419367",
+      "name": "Silversun",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/70/175248.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1992"
+      "releaseInfo": "2004"
     },
     {
       "type": "series",
-      "id": "tt0454656",
-      "name": "The Wiggles",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/254/636300.jpg",
+      "id": "tt0495020",
+      "name": "Mortified",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/59/148466.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
+      "releaseInfo": "2006"
     },
     {
       "type": "series",
-      "id": "tt0111978",
-      "name": "The Genie From Down Under",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/617/1543015.jpg",
+      "id": "tt0279556",
+      "name": "CyberGirl",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/34/87344.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1996"
+      "releaseInfo": "2001"
     },
     {
       "type": "series",
-      "id": "tt0098803",
-      "name": "The Girl from Tomorrow",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/34/87338.jpg",
+      "id": "tt0060025",
+      "name": "Skippy the Bush Kangaroo",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/33/83508.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1992"
+      "releaseInfo": "1968"
     }
   ]
 }

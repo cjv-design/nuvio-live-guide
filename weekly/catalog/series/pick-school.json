@@ -2,35 +2,35 @@
   "metas": [
     {
       "type": "series",
-      "id": "tt0419326",
-      "name": "Foster's Home for Imaginary Friends",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/324/810582.jpg",
+      "id": "tt0300865",
+      "name": "That's So Raven",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/8/20019.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2004"
+      "releaseInfo": "2003"
     },
     {
       "type": "series",
-      "id": "tt0184111",
-      "name": "Ed, Edd n' Eddy",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/61412.jpg",
+      "id": "tt0206511",
+      "name": "Even Stevens",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/12/30563.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "2000"
     },
     {
       "type": "series",
-      "id": "tt0278238",
-      "name": "Samurai Jack",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/33/82695.jpg",
+      "id": "tt0293737",
+      "name": "The Proud Family",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/188/470580.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
       "type": "series",
-      "id": "tt0259141",
-      "name": "Jackie Chan Adventures",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/22/57089.jpg",
+      "id": "tt0283226",
+      "name": "Totally Spies!",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/638/1596958.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2000"
+      "releaseInfo": "2001"
     }
   ]
 }
